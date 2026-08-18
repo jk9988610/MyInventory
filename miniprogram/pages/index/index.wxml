@@ -1,0 +1,48 @@
+<view class="container">
+  <view wx:if="{{!loginReady}}" class="card">
+    <text>正在登录…请确认已配置云开发环境 ID 并部署云函数 login。</text>
+  </view>
+
+  <view wx:if="{{loading && loginReady}}" class="empty-tip">加载中…</view>
+
+  <block wx:if="{{loginReady && !loading}}">
+    <view class="card stats-card">
+      <view class="stat-item">
+        <text class="stat-value">{{totalItems}}</text>
+        <text class="stat-label">物品总数</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-value">{{todayChanges}}</text>
+        <text class="stat-label">今日变动</text>
+      </view>
+    </view>
+
+    <view class="card">
+      <view class="section-title">快捷操作</view>
+      <view class="action-grid">
+        <button class="action-btn" bindtap="goItems">物品列表</button>
+        <button class="action-btn" bindtap="goStockIn">入库</button>
+        <button class="action-btn" bindtap="goStockOut">出库</button>
+        <button class="action-btn" bindtap="goScan">扫码</button>
+      </view>
+    </view>
+
+    <view class="card">
+      <view class="section-title flex-row">
+        <text>低库存提醒</text>
+        <text class="text-muted">{{lowStockItems.length}} 项</text>
+      </view>
+      <view wx:if="{{lowStockItems.length === 0}}" class="text-muted">暂无低库存物品</view>
+      <view
+        wx:for="{{lowStockItems}}"
+        wx:key="_id"
+        class="low-stock-item"
+        bindtap="goItemEdit"
+        data-id="{{item._id}}"
+      >
+        <text class="item-name">{{item.name}}</text>
+        <text class="text-danger">剩余 {{item.quantity}} {{item.unit || '个'}}</text>
+      </view>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,57 @@
+.search-bar {
+  margin-bottom: 16rpx;
+}
+
+.search-input {
+  background: #fff;
+  padding: 20rpx 24rpx;
+  border-radius: 12rpx;
+  border: 1rpx solid #e5e5e5;
+}
+
+.list-header {
+  margin-bottom: 16rpx;
+}
+
+.btn-add {
+  background: #07c160;
+  color: #fff;
+}
+
+.item-card {
+  padding: 0;
+}
+
+.item-main {
+  padding: 24rpx;
+}
+
+.item-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 8rpx;
+}
+
+.item-qty {
+  margin-top: 8rpx;
+  color: #07c160;
+}
+
+.item-actions {
+  display: flex;
+  gap: 16rpx;
+  padding: 16rpx 24rpx;
+  border-top: 1rpx solid #eee;
+}
+
+.mini-btn {
+  flex: 1;
+  background: #f0f9f4;
+  color: #07c160;
+  border: none;
+}
+
+.mini-btn.out {
+  background: #fff5f5;
+  color: #e64340;
+}

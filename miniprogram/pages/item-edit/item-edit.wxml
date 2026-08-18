@@ -1,0 +1,39 @@
+<view class="container">
+  <view class="card form-card">
+    <view class="form-item">
+      <text class="label">名称 *</text>
+      <input class="input" placeholder="物品名称" value="{{form.name}}" data-field="name" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">条码</text>
+      <input class="input" placeholder="条形码（可选）" value="{{form.barcode}}" data-field="barcode" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">分类</text>
+      <input class="input" placeholder="如：食品、工具" value="{{form.category}}" data-field="category" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">存放位置</text>
+      <input class="input" placeholder="如：厨房、书房" value="{{form.location}}" data-field="location" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">单位</text>
+      <input class="input" placeholder="个/包/瓶" value="{{form.unit}}" data-field="unit" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">当前数量</text>
+      <input class="input" type="number" value="{{form.quantity}}" data-field="quantity" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">低库存阈值</text>
+      <input class="input" type="number" value="{{form.lowStockThreshold}}" data-field="lowStockThreshold" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">备注</text>
+      <textarea class="textarea" placeholder="备注" value="{{form.note}}" data-field="note" bindinput="onInput" />
+    </view>
+  </view>
+
+  <button class="btn-primary save-btn" bindtap="onSave" disabled="{{saving}}">保存</button>
+  <button wx:if="{{isEdit}}" class="btn-delete" bindtap="onDelete">删除物品</button>
+</view>

@@ -1,0 +1,10 @@
+<view class="container">
+  <view class="card scan-card">
+    <view class="scan-title">扫描条形码</view>
+    <view class="text-muted">对准商品条形码，识别后可编辑、入库或出库</view>
+    <view wx:if="{{lastBarcode}}" class="last-barcode">上次条码：{{lastBarcode}}</view>
+    <button class="btn-primary scan-btn" bindtap="startScan" disabled="{{scanning}}">
+      {{scanning ? '扫码中…' : '重新扫码'}}
+    </button>
+  </view>
+</view>

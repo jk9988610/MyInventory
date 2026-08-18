@@ -1,0 +1,9 @@
+{
+  "name": "stock",
+  "version": "1.0.0",
+  "description": "入库/出库并记录流水，出库不可为负",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

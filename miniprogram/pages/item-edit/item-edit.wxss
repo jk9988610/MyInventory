@@ -1,0 +1,46 @@
+.form-card {
+  padding: 8rpx 24rpx;
+}
+
+.form-item {
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.form-item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  display: block;
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 8rpx;
+}
+
+.input {
+  width: 100%;
+  padding: 12rpx 0;
+  font-size: 30rpx;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 120rpx;
+  font-size: 30rpx;
+}
+
+.save-btn {
+  margin-top: 32rpx;
+  width: 100%;
+}
+
+.btn-delete {
+  margin-top: 16rpx;
+  width: 100%;
+  background: #fff;
+  color: #e64340;
+  border: 2rpx solid #e64340;
+  border-radius: 8rpx;
+  font-size: 30rpx;
+}
