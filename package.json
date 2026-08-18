@@ -1,0 +1,13 @@
+{
+  "name": "myinventory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "个人家用库存管理微信小程序",
+  "scripts": {
+    "preview": "bash scripts/preview.sh",
+    "upload": "bash scripts/upload.sh"
+  },
+  "devDependencies": {
+    "miniprogram-ci": "^2.0.10"
+  }
+}

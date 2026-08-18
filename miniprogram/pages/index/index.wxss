@@ -1,0 +1,57 @@
+.stats-card {
+  display: flex;
+  justify-content: space-around;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #07c160;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+}
+
+.action-btn {
+  background: #f0f9f4;
+  color: #07c160;
+  border: none;
+  font-size: 28rpx;
+  padding: 24rpx;
+  border-radius: 12rpx;
+}
+
+.low-stock-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.low-stock-item:last-child {
+  border-bottom: none;
+}
+
+.item-name {
+  flex: 1;
+  margin-right: 16rpx;
+}

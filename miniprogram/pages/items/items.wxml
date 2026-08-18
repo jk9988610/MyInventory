@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="search-bar">
+    <input
+      class="search-input"
+      placeholder="搜索名称、分类、位置"
+      value="{{keyword}}"
+      bindinput="onSearchInput"
+    />
+  </view>
+
+  <view class="list-header flex-row">
+    <text class="text-muted">共 {{filteredItems.length}} 项</text>
+    <button class="btn-add" size="mini" bindtap="goAdd">新增物品</button>
+  </view>
+
+  <view wx:if="{{loading}}" class="empty-tip">加载中…</view>
+  <view wx:elif="{{filteredItems.length === 0}}" class="empty-tip">暂无物品，点击「新增物品」添加</view>
+
+  <view wx:for="{{filteredItems}}" wx:key="_id" class="card item-card">
+    <view class="item-main" bindtap="goEdit" data-id="{{item._id}}">
+      <view class="item-title">{{item.name}}</view>
+      <view class="item-meta text-muted">
+        <text wx:if="{{item.category}}">{{item.category}}</text>
+        <text wx:if="{{item.location}}"> · {{item.location}}</text>
+      </view>
+      <view class="item-qty">数量：{{item.quantity}} {{item.unit || '个'}}</view>
+      <view wx:if="{{item.barcode}}" class="text-muted">条码：{{item.barcode}}</view>
+    </view>
+    <view class="item-actions">
+      <button size="mini" class="mini-btn" bindtap="goStockIn" data-id="{{item._id}}">入库</button>
+      <button size="mini" class="mini-btn out" bindtap="goStockOut" data-id="{{item._id}}">出库</button>
+    </view>
+  </view>
+</view>

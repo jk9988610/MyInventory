@@ -1,0 +1,11 @@
+@import "../item-edit/item-edit.wxss";
+
+.picker-value {
+  padding: 12rpx 0;
+  font-size: 30rpx;
+  color: #333;
+}
+
+.current-qty {
+  padding: 0 0 16rpx;
+}

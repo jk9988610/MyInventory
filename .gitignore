@@ -1,0 +1,17 @@
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+
+# 微信密钥与本地配置（禁止提交）
+private.*.key
+*.key
+miniprogram/config.local.js
+
+# miniprogram-ci 输出
+wechat-preview.txt
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
